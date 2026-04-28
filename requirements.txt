@@ -1,0 +1,23 @@
+# Core AI and Vision Libraries
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+Pillow
+
+# Data Handling and Graphing
+pandas
+matplotlib
+plotly
+
+# Web Application (Backend)
+Flask
+Flask-SQLAlchemy
+fastapi>=0.110.0 # Pin to ensure Pydantic v2 compatibility
+
+# IoT and Alerting
+pyserial
+python-telegram-bot
+pushbullet.py
+fpdf
